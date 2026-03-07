@@ -1,0 +1,30 @@
+{
+  "sections": [
+    {
+      "key": "faq-accordion",
+      "name": "FAQ Accordion",
+      "category": "faq",
+      "thumbnail": "https://placehold.co/400x250/0ea5e9/white?text=FAQ",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\" style=\"max-width: 800px;\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n      <p class=\"lead text-muted\">{{subheading}}</p>\n    </div>\n    <div class=\"accordion\" id=\"faqAccordion\">\n      {{#faqs}}\n      <div class=\"accordion-item border-0 mb-3 shadow-sm\">\n        <h2 class=\"accordion-header\">\n          <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#faq-{{_idx}}\">{{question}}</button>\n        </h2>\n        <div id=\"faq-{{_idx}}\" class=\"accordion-collapse collapse\">\n          <div class=\"accordion-body text-muted\">{{answer}}</div>\n        </div>\n      </div>\n      {{/faqs}}\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Frequently Asked Questions"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Got questions? We have answers."},
+        {
+          "key": "faqs",
+          "type": "repeater",
+          "label": "FAQ Items",
+          "fields": [
+            {"key": "question", "type": "text", "label": "Question", "default": "How do I get started?"},
+            {"key": "answer", "type": "textarea", "label": "Answer", "default": "Simply create a new component, select your desired sections, customize them, and publish!"}
+          ],
+          "default": [
+            {"question": "How do I get started?", "answer": "Simply create a new component, select your desired sections, customize them, and publish!"},
+            {"question": "Can I customize the designs?", "answer": "Every section is fully customizable. Change text, images, colors, and more."},
+            {"question": "Is it mobile responsive?", "answer": "Yes! All sections are built with Bootstrap 5 and are fully responsive."}
+          ]
+        },
+        {"key": "bg_color", "type": "color", "label": "Background", "default": "#ffffff"}
+      ]
+    }
+  ]
+}

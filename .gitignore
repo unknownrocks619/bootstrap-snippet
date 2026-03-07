@@ -1,0 +1,19 @@
+# Composer
+/vendor/
+composer.lock
+
+# macOS
+.DS_Store
+
+# PHPUnit
+/.phpunit.cache
+/.phpunit.result.cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Laravel published assets (not part of the package source)
+/public/vendor/

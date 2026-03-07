@@ -1,0 +1,20 @@
+{
+  "sections": [
+    {
+      "key": "contact-form",
+      "name": "Contact Form",
+      "category": "contact",
+      "thumbnail": "https://placehold.co/400x250/ef4444/white?text=Contact",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"row g-5\">\n      <div class=\"col-lg-6\">\n        <h2 class=\"display-5 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h2>\n        <p class=\"lead text-muted mb-5\" data-bs-field=\"description\">{{description}}</p>\n        <div class=\"mb-3\"><strong>Email:</strong> <span data-bs-field=\"email\">{{email}}</span></div>\n        <div class=\"mb-3\"><strong>Phone:</strong> <span data-bs-field=\"phone\">{{phone}}</span></div>\n        <div><strong>Address:</strong> <span data-bs-field=\"address\">{{address}}</span></div>\n      </div>\n      <div class=\"col-lg-6\">\n        <div class=\"card border-0 shadow-sm p-4\">\n          <form>\n            <div class=\"mb-3\"><input type=\"text\" class=\"form-control\" placeholder=\"Your Name\"></div>\n            <div class=\"mb-3\"><input type=\"email\" class=\"form-control\" placeholder=\"Your Email\"></div>\n            <div class=\"mb-3\"><textarea class=\"form-control\" rows=\"4\" placeholder=\"Your Message\"></textarea></div>\n            <button type=\"submit\" class=\"btn btn-primary btn-lg w-100\" data-bs-field=\"btn_text\">{{btn_text}}</button>\n          </form>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Get In Touch"},
+        {"key": "description", "type": "textarea", "label": "Description", "default": "Have a question or want to work together? We would love to hear from you."},
+        {"key": "email", "type": "text", "label": "Email", "default": "hello@example.com"},
+        {"key": "phone", "type": "text", "label": "Phone", "default": "+1 (555) 123-4567"},
+        {"key": "address", "type": "text", "label": "Address", "default": "123 Main St, City, Country"},
+        {"key": "btn_text", "type": "text", "label": "Button Text", "default": "Send Message"},
+        {"key": "bg_color", "type": "color", "label": "Background", "default": "#fff1f2"}
+      ]
+    }
+  ]
+}

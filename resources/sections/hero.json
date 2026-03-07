@@ -1,0 +1,67 @@
+{
+  "sections": [
+    {
+      "key": "hero-centered",
+      "name": "Centered Hero",
+      "category": "hero",
+      "thumbnail": "https://placehold.co/400x250/6366f1/white?text=Centered+Hero",
+      "html": "<section class=\"py-5 bg-primary text-white\" style=\"background: linear-gradient(135deg, {{bg_color_1}} 0%, {{bg_color_2}} 100%); min-height: 80vh; display: flex; align-items: center;\">\n  <div class=\"container text-center\">\n    <h1 class=\"display-3 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h1>\n    <p class=\"lead mb-4 mx-auto\" style=\"max-width: 700px;\" data-bs-field=\"subheading\">{{subheading}}</p>\n    <div class=\"d-flex gap-3 justify-content-center\">\n      <a href=\"{{btn_primary_url}}\" class=\"btn btn-light btn-lg px-5\" data-bs-field=\"btn_primary_text\">{{btn_primary_text}}</a>\n      <a href=\"{{btn_secondary_url}}\" class=\"btn btn-outline-light btn-lg px-5\" data-bs-field=\"btn_secondary_text\">{{btn_secondary_text}}</a>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Build Amazing Websites Faster"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Create beautiful, responsive websites with our powerful page builder. No coding required."},
+        {"key": "btn_primary_text", "type": "text", "label": "Primary Button Text", "default": "Get Started"},
+        {"key": "btn_primary_url", "type": "url", "label": "Primary Button URL", "default": "#"},
+        {"key": "btn_secondary_text", "type": "text", "label": "Secondary Button Text", "default": "Learn More"},
+        {"key": "btn_secondary_url", "type": "url", "label": "Secondary Button URL", "default": "#"},
+        {"key": "bg_color_1", "type": "color", "label": "Background Color Start", "default": "#6366f1"},
+        {"key": "bg_color_2", "type": "color", "label": "Background Color End", "default": "#8b5cf6"}
+      ]
+    },
+    {
+      "key": "hero-image-right",
+      "name": "Hero with Image Right",
+      "category": "hero",
+      "thumbnail": "https://placehold.co/400x250/10b981/white?text=Hero+Image+Right",
+      "html": "<section class=\"py-5\" style=\"min-height: 80vh; display: flex; align-items: center; background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"row align-items-center g-5\">\n      <div class=\"col-lg-6\">\n        <span class=\"badge bg-success bg-opacity-10 text-success px-3 py-2 mb-3\" data-bs-field=\"badge_text\">{{badge_text}}</span>\n        <h1 class=\"display-4 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h1>\n        <p class=\"lead text-muted mb-4\" data-bs-field=\"description\">{{description}}</p>\n        <a href=\"{{btn_url}}\" class=\"btn btn-success btn-lg px-5\" data-bs-field=\"btn_text\">{{btn_text}}</a>\n      </div>\n      <div class=\"col-lg-6\">\n        <img src=\"{{image}}\" alt=\"Hero\" class=\"img-fluid rounded-4 shadow-lg\" data-bs-field=\"image\">\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "badge_text", "type": "text", "label": "Badge Text", "default": "NEW RELEASE"},
+        {"key": "heading", "type": "text", "label": "Heading", "default": "The Modern Way to Build Web Pages"},
+        {"key": "description", "type": "textarea", "label": "Description", "default": "Drag, drop, and customize beautiful Bootstrap sections to create stunning landing pages in minutes."},
+        {"key": "btn_text", "type": "text", "label": "Button Text", "default": "Start Building"},
+        {"key": "btn_url", "type": "url", "label": "Button URL", "default": "#"},
+        {"key": "image", "type": "image", "label": "Hero Image", "default": "https://placehold.co/600x400/e2e8f0/475569?text=Hero+Image"},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#ffffff"}
+      ]
+    },
+    {
+      "key": "hero-fullscreen-bg",
+      "name": "Fullscreen Background Hero",
+      "category": "hero",
+      "thumbnail": "https://placehold.co/400x250/1e293b/white?text=Fullscreen+BG",
+      "html": "<section class=\"position-relative d-flex align-items-center\" style=\"min-height: 100vh; background: url('{{bg_image}}') center/cover no-repeat;\">\n  <div class=\"position-absolute top-0 start-0 w-100 h-100\" style=\"background-color: rgba(0,0,0,{{overlay_opacity}});\"></div>\n  <div class=\"container position-relative text-center text-white\">\n    <h1 class=\"display-2 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h1>\n    <p class=\"lead mb-5 mx-auto\" style=\"max-width: 600px;\" data-bs-field=\"subheading\">{{subheading}}</p>\n    <a href=\"{{btn_url}}\" class=\"btn btn-warning btn-lg px-5 py-3\" data-bs-field=\"btn_text\">{{btn_text}}</a>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Stunning Visual Experience"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Create immersive landing pages with full-screen backgrounds and overlay effects."},
+        {"key": "btn_text", "type": "text", "label": "Button Text", "default": "Explore Now"},
+        {"key": "btn_url", "type": "url", "label": "Button URL", "default": "#"},
+        {"key": "bg_image", "type": "image", "label": "Background Image", "default": "https://placehold.co/1920x1080/1e293b/475569?text=Background"},
+        {"key": "overlay_opacity", "type": "text", "label": "Overlay Opacity (0-1)", "default": "0.6"}
+      ]
+    },
+    {
+      "key": "hero-split",
+      "name": "Split Hero 50/50",
+      "category": "hero",
+      "thumbnail": "https://placehold.co/400x250/f59e0b/white?text=Split+Hero",
+      "html": "<section class=\"overflow-hidden\" style=\"min-height: 80vh;\">\n  <div class=\"row g-0\" style=\"min-height: 80vh;\">\n    <div class=\"col-lg-6 d-flex align-items-center\" style=\"background-color: {{bg_color}};\">\n      <div class=\"p-5\">\n        <h1 class=\"display-4 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h1>\n        <p class=\"lead text-muted mb-4\" data-bs-field=\"description\">{{description}}</p>\n        <div class=\"d-flex gap-3\">\n          <a href=\"{{btn_url}}\" class=\"btn btn-dark btn-lg px-4\" data-bs-field=\"btn_text\">{{btn_text}}</a>\n        </div>\n      </div>\n    </div>\n    <div class=\"col-lg-6\" style=\"background: url('{{image}}') center/cover no-repeat; min-height: 400px;\" data-bs-field=\"image\"></div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Design Without Limits"},
+        {"key": "description", "type": "textarea", "label": "Description", "default": "Split layouts give your content room to breathe while showcasing stunning imagery."},
+        {"key": "btn_text", "type": "text", "label": "Button Text", "default": "Get Started"},
+        {"key": "btn_url", "type": "url", "label": "Button URL", "default": "#"},
+        {"key": "image", "type": "image", "label": "Right Image", "default": "https://placehold.co/800x600/f59e0b/white?text=Split+Image"},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#fffbeb"}
+      ]
+    }
+  ]
+}

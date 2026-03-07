@@ -1,0 +1,1115 @@
+{
+    "sections": [
+        {
+            "key": "left-jumbotron",
+            "name": "Left Jumbotron",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container py-5 mb-4 bg-light rounded-3 \">\n\t<div class=\"p-5 mb-4 lc-block\">\n\t\t<div class=\"lc-block\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<h2 class=\"fw-bolder display-3\">{{heading}}</h2>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block col-md-8\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<p class=\"lead\">{{subtitle}}\n\t\t\t\t</p>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block\">\n\t\t\t<a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Custom jumbotron"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Using a series of utilities, you can create this jumbotron, just like the one in previous versions of Bootstrap. Check out the examples below for how you can remix and restyle it to your liking."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "centered-hero",
+            "name": "Centered hero",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid px-4 py-5 my-5 text-center\">\n\t<div class=\"lc-block d-block mx-auto mb-4\">\n\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" width=\"5em\" height=\"5em\" lc-helper=\"svg-icon\" fill=\"currentColor\">\n\t\t\t<path d=\"M248 8C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385 8 248 8zm121.8 169.9l-40.7 191.8c-3 13.6-11.1 16.9-22.4 10.5l-62-45.7-29.9 28.8c-3.3 3.3-6.1 6.1-12.5 6.1l4.4-63.1 114.9-103.8c5-4.4-1.1-6.9-7.7-2.5l-142 89.4-61.2-19.1c-13.3-4.2-13.6-13.3 2.8-19.7l239.1-92.2c11.1-4 20.8 2.7 17.2 19.5z\"></path>\n\t\t</svg>\n\t</div>\n\t<div class=\"lc-block\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block col-lg-6 mx-auto mb-4\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<p class=\"lead \">{{subtitle}}</p>\n\n\t\t</div>\n\t</div>\n\n\t<div class=\"lc-block d-grid gap-2 d-sm-flex justify-content-sm-center\"> <a class=\"btn btn-primary btn-lg px-4 gap-3\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t<a class=\"btn btn-outline-secondary btn-lg px-4\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps over the lazy dog"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "centered-hero-2",
+            "name": "Centered Hero 2",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container text-center py-5 mb-4 \">\n\t<div class=\"p-5 mb-4 lc-block\">\n\t\t<div class=\"lc-block mb-4\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<h2 class=\"fw-bold display-2\">{{heading}}</h2>\n\t\t\t\t<h2 class=\"fw-bold display-2\">over the lazy dog<br></h2>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block mb-5\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<p class=\"lead\">Using a series of utilities, you can create this jumbotron.<br>just like the one in previous versions of Bootstrap.</p>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block mb-2\">\n\t\t\t<a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t</div>\n\t\t<div class=\"lc-block\">\n\t\t\t<a class=\"btn btn-link btn-sm\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Using a series of utilities, you can create this jumbotron.just like the one in previous versions of Bootstrap."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Learn more"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "centered-hero-with-big-image",
+            "name": "Centered hero with Large Image",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid px-4 py-5 my-5 text-center\">\n\t<div class=\"lc-block mb-4\">\n\t\t<div editable=\"rich\">\n\t\t\t<h2 class=\"display-2 fw-bold\">Level up your <span class=\"text-primary\">WordPress page!</span></h2>\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block col-lg-6 mx-auto mb-5\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<p class=\"lead\">{{subtitle}}</p>\n\t\t</div>\n\t</div>\n\n\t<div class=\"lc-block d-grid gap-2 d-sm-flex justify-content-sm-center mb-5\"> <a class=\"btn btn-primary btn-lg px-4 gap-3\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t<a class=\"btn btn-outline-secondary btn-lg px-4\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t</div>\n\t<div class=\"lc-block d-grid gap-2 d-sm-flex justify-content-sm-center\">\n\t\t<img class=\"img-fluid\" src=\"{{image_url}}\" width=\"\" height=\"783\" srcset=\"\" sizes=\"\" alt=\"\">\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Level up your WordPress page!"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Quickly design and customize responsive mobile-first sites with Bootstrap"
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Try it free"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Learn more"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "fireworks",
+            "name": "Fireworks",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<!-- Hero Section -->\n<section class=\"hero position-relative vh-100 d-flex align-items-center bg-black\">\n\t<canvas id=\"fireworksCanvas\" class=\"position-absolute top-0 start-0 w-100 h-100\" style=\"z-index: 0; pointer-events: none;\"></canvas>\n\t<div class=\"bg-image position-absolute top-0 start-0 w-100 h-100\">\n\n\t</div>\n\t<div class=\"container position-relative z-1\">\n\t\t<div class=\"row justify-content-center text-center text-white\">\n\t\t\t<div class=\"col-lg-8\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"display-1\">{{heading}}</h1>\n\t\t\t\t\t<p class=\"lead mb-5\">{{subtitle}}</p>\n\t\t\t\t</div>\n\t\t\t\t<a href=\"{{button_url}}\" class=\"btn btn-primary btn-lg px-4 me-3\">{{button_text}}</a>\n\t\t\t\t<a href=\"{{button2_url}}\" class=\"btn btn-outline-light btn-lg px-4\">{{button2_text}}</a>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n\n\t<script>\n\t//lc-needs-hard-refresh\n\t(function() {\n\t\tconst canvas = document.getElementById('fireworksCanvas');\n\t\tconst ctx = canvas.getContext('2d');\n\t\tlet w = canvas.width = window.innerWidth;\n\t\tlet h = canvas.height = window.innerHeight;\n\t\tconst particles = [];\n\t\tconst fireworks = [];\n\n\t\tclass Firework {\n\t\t\tconstructor() {\n\t\t\t\tthis.x = Math.random() * w;\n\t\t\t\tthis.y = h;\n\t\t\t\tthis.targetY = Math.random() * (h * 0.5);\n\t\t\t\tthis.speed = 3;\n\t\t\t\tthis.color = `hsl(${Math.random() * 360}, 100%, 50%)`;\n\t\t\t}\n\n\t\t\tupdate() {\n\t\t\t\tthis.y -= this.speed;\n\t\t\t\treturn this.y > this.targetY;\n\t\t\t}\n\n\t\t\tdraw() {\n\t\t\t\tctx.fillStyle = this.color;\n\t\t\t\tctx.beginPath();\n\t\t\t\tctx.arc(this.x, this.y, 2, 0, Math.PI * 2);\n\t\t\t\tctx.fill();\n\t\t\t}\n\n\t\t\texplode() {\n\t\t\t\tfor(let i = 0; i < 50; i++) {\n\t\t\t\t\tparticles.push(new Particle(this.x, this.y, this.color));\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t\tclass Particle {\n\t\t\tconstructor(x, y, color) {\n\t\t\t\tthis.x = x;\n\t\t\t\tthis.y = y;\n\t\t\t\tthis.color = color;\n\t\t\t\tconst angle = Math.random() * Math.PI * 2;\n\t\t\t\tconst speed = Math.random() * 5 + 2;\n\t\t\t\tthis.velX = Math.cos(angle) * speed;\n\t\t\t\tthis.velY = Math.sin(angle) * speed;\n\t\t\t\tthis.life = 1;\n\t\t\t}\n\n\t\t\tupdate() {\n\t\t\t\tthis.x += this.velX;\n\t\t\t\tthis.y += this.velY;\n\t\t\t\tthis.velY += 0.1;\n\t\t\t\tthis.life -= 0.02;\n\t\t\t\treturn this.life > 0;\n\t\t\t}\n\n\t\t\tdraw() {\n\t\t\t\tctx.fillStyle = this.color;\n\t\t\t\tctx.globalAlpha = this.life;\n\t\t\t\tctx.beginPath();\n\t\t\t\tctx.arc(this.x, this.y, 1, 0, Math.PI * 2);\n\t\t\t\tctx.fill();\n\t\t\t}\n\t\t}\n\n\t\tfunction animate() {\n\t\t\tctx.fillStyle = 'rgba(0, 0, 0, 0.1)';\n\t\t\tctx.fillRect(0, 0, w, h);\n\n\t\t\tif(Math.random() < 0.05) {\n\t\t\t\tfireworks.push(new Firework());\n\t\t\t}\n\n\t\t\tfireworks.forEach((fw, i) => {\n\t\t\t\tif(!fw.update()) {\n\t\t\t\t\tfw.explode();\n\t\t\t\t\tfireworks.splice(i, 1);\n\t\t\t\t}\n\t\t\t\tfw.draw();\n\t\t\t});\n\n\t\t\tparticles.forEach((p, i) => {\n\t\t\t\tif(!p.update()) {\n\t\t\t\t\tparticles.splice(i, 1);\n\t\t\t\t} else {\n\t\t\t\t\tp.draw();\n\t\t\t\t}\n\t\t\t});\n\n\t\t\tctx.globalAlpha = 1;\n\t\t\trequestAnimationFrame(animate);\n\t\t}\n\n\t\twindow.addEventListener('resize', () => {\n\t\t\tw = canvas.width = window.innerWidth;\n\t\t\th = canvas.height = window.innerHeight;\n\t\t});\n\n\t\tanimate();\n\t})();\n\t</script>\n</section>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Welcome to Digital Excellence"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Creating exceptional web experiences that spark innovation and drive success. Let's bring your digital vision to life."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Discover More"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#services"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Get Started"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#contact"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-glassmorphism",
+            "name": "Jumbotron with Glassmorphism",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div lc-helper=\"background\" class=\"container-fluid py-5 mb-4 d-flex justify-content-center\" style=\"\">\n\t<div class=\"p-5 mb-4 lc-block col-xxl-7 col-lg-8 col-12\" style=\" backdrop-filter: blur(6px) saturate(102%);\n    -webkit-backdrop-filter: blur(6px) saturate(102%);\n    background-color: rgba(255, 255, 255, 0.45);\n    border-radius: 12px;\n    border: 1px solid rgba(209, 213, 219, 0.3);\">\n\t\t<div class=\"lc-block\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<h2 class=\"fw-bolder display-3\">{{heading}}</h2>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block col-md-8\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<p class=\"lead\">{{subtitle}}\n\t\t\t\t</p>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"lc-block\">\n\t\t\t<a class=\"btn btn-dark\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Custom jumbotron"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Using a series of utilities, you can create this jumbotron, just like the one in previous versions of Bootstrap. Check out the examples below for how you can remix and restyle it to your liking."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "diagonal-hero-section",
+            "name": "Diagonal Hero Section",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"overflow-hidden\">\n\t<div class=\"container-fluid col-xxl-8\">\n\t\t<div class=\"row flex-lg-nowrap align-items-center g-5\">\n\t\t\t<div class=\"order-lg-1 w-100\">\n\t\t\t\t<img style=\"clip-path: polygon(25% 0%, 100% 0%, 100% 99%, 0% 100%);\" src=\"{{hero_image}}\" class=\"d-block mx-lg-auto img-fluid\" alt=\"Photo by Milad Fakurian\" loading=\"lazy\" srcset=\"placeholder.mp4\" sizes=\"(max-width: 1080px) 100vw, 1080px\" width=\"2160\" height=\"768\">\n\t\t\t</div>\n\t\t\t<div class=\"col-lg-6 col-xl-5 text-center text-lg-start pt-lg-5 mt-xl-4\">\n\t\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t\t<h1 class=\"fw-bold display-3\">{{heading}}</h1>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\n\t\t\t\t<div class=\"lc-block mb-5\">\n\t\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t\t<p class=\"rfs-8\"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc et metus id ligula malesuada placerat sit amet quis enim.</p>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\n\t\t\t\t<div class=\"lc-block mb-6\"><a class=\"btn btn-primary px-4 me-md-2 btn-lg\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t</div>\n\n\t\t\t\t<div class=\"lc-block\">\n\t\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t\t<p class=\"fw-bold\"> Business collaboration based on trust:</p>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"row\">\n\t\t\t\t\t<div class=\"lc-block col-3\"><img class=\"img-fluid wp-image-975\" src=\"{{gallery_image_1}}\" width=\"\" height=\"300\" srcset=\"\" sizes=\"\" alt=\"\"></div>\n\t\t\t\t\t<div class=\"lc-block col-3\"><img class=\"img-fluid wp-image-977\" src=\"{{gallery_image_2}}\" width=\"\" height=\"300\" srcset=\"\" sizes=\"\" alt=\"\"></div>\n\t\t\t\t\t<div class=\"lc-block col-3\"><img class=\"img-fluid wp-image-974\" src=\"{{gallery_image_3}}\" width=\"\" height=\"300\" srcset=\"\" sizes=\"\" alt=\"\"></div>\n\t\t\t\t\t<div class=\"lc-block col-3\"><img class=\"img-fluid wp-image-967\" src=\"{{gallery_image_4}}\" width=\"\" height=\"300\" srcset=\"\" sizes=\"\" alt=\"\"></div>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t</div><!-- /lc-block -->\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "hero_image",
+                    "type": "image",
+                    "label": "Hero Image",
+                    "default": "https://placehold.co/2160x768/e2e8f0/475569?text=Hero"
+                },
+                {
+                    "key": "gallery_image_1",
+                    "type": "image",
+                    "label": "Gallery Image 1",
+                    "default": "https://placehold.co/600x300/dbeafe/1e40af?text=Gallery+1"
+                },
+                {
+                    "key": "gallery_image_2",
+                    "type": "image",
+                    "label": "Gallery Image 2",
+                    "default": "https://placehold.co/600x300/dcfce7/166534?text=Gallery+2"
+                },
+                {
+                    "key": "gallery_image_3",
+                    "type": "image",
+                    "label": "Gallery Image 3",
+                    "default": "https://placehold.co/600x300/fef3c7/92400e?text=Gallery+3"
+                },
+                {
+                    "key": "gallery_image_4",
+                    "type": "image",
+                    "label": "Gallery Image 4",
+                    "default": "https://placehold.co/600x300/fce7f3/9d174d?text=Gallery+4"
+                },
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps over the lazy dog"
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Get it now"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                }
+            ]
+        },
+        {
+            "key": "centered-screenshot",
+            "name": "Centered screenshot",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid px-4 py-5 my-5 text-center\">\n\t<div class=\"lc-block\">\n\t\t<div editable=\"rich\">\n\t\t\t<h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block col-lg-6 mx-auto mb-4\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<p class=\"lead \">{{subtitle}}</p>\n\t\t</div>\n\t</div>\n\n\t<div class=\"lc-block d-grid gap-2 d-sm-flex justify-content-sm-center mb-5\"> <a class=\"btn btn-primary btn-lg px-4 gap-3\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t<a class=\"btn btn-outline-secondary btn-lg px-4\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t</div>\n\t<div class=\"lc-block d-grid gap-2 d-sm-flex justify-content-sm-center\">\n\t\t<div class=\"overflow-hidden\" style=\"max-height: 30vh;\">\n\t\t\t<div class=\"container px-5\">\n\t\t\t\t<img class=\"img-fluid border rounded-3 shadow-lg mb-4\" src=\"{{image_url}}\" alt=\"Photo by Pankaj Patel\">\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps over the lazy dog"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-gallery-and-squared-bg",
+            "name": "Hero with gallery and squared bg",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid pt-5 px-3 px-md-4\">\n\t<div class=\"row g-3 mb-4 mb-lg-5\">\n\t\t{{#images}}\n\t\t<div class=\"col-6 col-md-4 col-lg-3\">\n\t\t\t<img class=\"img-fluid rounded-3 w-100\" src=\"{{image_url}}\" alt=\"{{caption}}\" style=\"height:200px;object-fit:cover;\">\n\t\t</div>\n\t\t{{/images}}\n\t</div>\n</div>\n<div class=\"container pb-5\">\n\t<div class=\"row justify-content-center\">\n\t\t<div class=\"text-center col-md-8\">\n\t\t\t<h1 class=\"fw-bold\">{{heading}}</h1>\n\t\t\t<p class=\"lead text-muted\">{{subtitle}}</p>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Heading",
+                    "default": "Our Work"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle",
+                    "default": "A selection of our finest work."
+                },
+                {
+                    "key": "images",
+                    "type": "repeater",
+                    "label": "Gallery Images",
+                    "fields": [
+                        {
+                            "key": "image_url",
+                            "type": "image",
+                            "label": "Image",
+                            "default": "https://placehold.co/600x400/e2e8f0/475569?text=Image"
+                        },
+                        {
+                            "key": "caption",
+                            "type": "text",
+                            "label": "Caption / Alt",
+                            "default": ""
+                        }
+                    ],
+                    "default": [
+                        {
+                            "image_url": "https://placehold.co/600x400/e2e8f0/475569?text=Image+1",
+                            "caption": ""
+                        },
+                        {
+                            "image_url": "https://placehold.co/600x400/dbeafe/1e40af?text=Image+2",
+                            "caption": ""
+                        },
+                        {
+                            "image_url": "https://placehold.co/600x400/dcfce7/166534?text=Image+3",
+                            "caption": ""
+                        },
+                        {
+                            "image_url": "https://placehold.co/600x400/fef3c7/92400e?text=Image+4",
+                            "caption": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "jumbotron-with-play-button-requires-glightbox",
+            "name": "Jumbotron with Play Button",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid px-4 py-5 my-5 text-center\">\n\t<div class=\"lc-block col-lg-6 mx-auto\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<p class=\"lead \">{{subtitle}}</p>\n\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<h2 class=\"fw-bold display-2\">{{heading}}</h2>\n\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block col-lg-6 mx-auto mb-4\">\n\t\t<div editable=\"rich\">\n\n\t\t\t<p class=\"lead \">Requires gLightbox to be enabled in order to open the video in a lightbox upon clicking the button below. Just enable the lightbox feature in Picostrap's Customizer</p>\n\n\t\t</div>\n\t</div>\n\t<div class=\"lc-block d-block mx-auto mb-4\">\n\t\t<a class=\"glightbox\" href=\"{{video_url}}\">\n\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"7em\" height=\"7em\" fill=\"currentColor\" viewBox=\"0 0 16 16\" lc-helper=\"svg-icon\" class=\"text-primary\">\n\t\t\t\t<path d=\"M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814l-3.5-2.5z\"></path>\n\t\t\t</svg>\n\t\t</a>\n\t</div>\n</div>\n    <!-- lazily load the gLightbox CSS file -->",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Learn, Watch, Design"
+                },
+                {
+                    "key": "video_url",
+                    "type": "video",
+                    "label": "Video URL (for lightbox)",
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "key": "hero-video",
+            "name": "Hero with Video Play Button",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container py-5\">\n\t<div class=\"row mb-4 mb-lg-5\">\n\t\t<div class=\"col-lg-9 mx-auto text-center\">\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"display-2 fw-bold\">{{heading}}</h1>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<!-- /lc-block -->\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\n\t\t\t\t\t<p class=\"text-muted lead\">{{subtitle}}&nbsp;</p>\n\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block d-grid d-lg-block gap-2\"><a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t<a class=\"btn btn-outline-primary\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t\t\t</div>\n\t\t\t<!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n\n\t<div class=\"row mb-4 \">\n\t\t<div class=\"col-lg-10 mx-auto text-center\">\n\t\t\t<!-- requires glightbox, please flag the option in the picostrap customizer panel-->\n\t\t\t<div class=\"lc-block position-relative\"><img class=\"img-fluid rounded shadow\" src=\"{{image_url}}\" srcset=\"placeholder.mp4\" sizes=\"(max-width: 3695px) 100vw, 3695px\" width=\"3695\" height=\"\" alt=\"Photo by Clark Van Der Beken\">\n\t\t\t\t<a class=\"position-absolute top-50 start-50 translate-middle glightbox d-flex justify-content-center align-items-center\" href=\"#\">\n\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"5em\" height=\"5em\" fill=\"currentColor\" class=\"text-white\" viewBox=\"0 0 16 16\" lc-helper=\"svg-icon\">\n\t\t\t\t\t\t<path d=\"M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814l-3.5-2.5z\"></path>\n\t\t\t\t\t</svg>\n\t\t\t\t</a>\n\t\t\t</div>\n\t\t</div><!-- /col -->\n\t</div>\n</div>\n    <!-- lazily load the gLightbox CSS file -->",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Lorem ipsum dolor sit amet, consectetur."
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipisicing elit nam. Velit temporibus impedit maxime repellendus esse"
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-video-on-the-side",
+            "name": "Hero with Video on the side",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container py-5\">\n\t<div class=\"row mb-4 align-items-center flex-lg-row-reverse\">\n\t\t<div class=\"col-md-6 col-xl-7 mb-4 mb-lg-0 \" style=\"\">\n\t\t\t<!-- requires glightbox, please flag the option in the picostrap customizer panel-->\n\t\t\t<div class=\"lc-block position-relative\"><img class=\"img-fluid rounded shadow\" src=\"{{image_url}}\" srcset=\"placeholder.mp4\" sizes=\"(max-width: 3840px) 100vw, 3840px\" width=\"3840\" height=\"\" alt=\"Photo by Richard Horvath\">\n\t\t\t\t<a class=\"position-absolute top-50 start-50 translate-middle glightbox d-flex justify-content-center align-items-center\" href=\"#\">\n\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"5em\" height=\"5em\" fill=\"currentColor\" class=\"text-white\" viewBox=\"0 0 16 16\" lc-helper=\"svg-icon\">\n\t\t\t\t\t\t<path d=\"M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.79 5.093A.5.5 0 0 0 6 5.5v5a.5.5 0 0 0 .79.407l3.5-2.5a.5.5 0 0 0 0-.814l-3.5-2.5z\"></path>\n\t\t\t\t\t</svg>\n\t\t\t\t</a>\n\t\t\t</div>\n\t\t</div><!-- /col -->\n\t\t<div class=\"col-md-6 col-xl-5\">\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"fw-bolder display-2\">{{heading}}</h1>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<!-- /lc-block -->\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\n\t\t\t\t\t<p class=\"lead\">{{subtitle}}</p>\n\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-lg btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n</div>\n    <!-- lazily load the gLightbox CSS file -->",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Lorem ipsum dolor sit"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam velit temporibus impedits maxime repellendus esse tempore odio voluptatum iusto consectetur voluptates."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Get it now"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "responsive-left-aligned-hero-with-image",
+            "name": "Responsive left-aligned hero with image",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container py-6\">\n\t<div class=\"row flex-lg-row-reverse align-items-center g-5\">\n\t\t<div class=\"col-10 mx-auto col-sm-8 col-lg-6\">\n\t\t\t<img src=\"{{image_url}}\" class=\"d-block mx-lg-auto img-fluid\" alt=\"\" loading=\"lazy\">\n\t\t</div>\n\t\t<div class=\"col-lg-6\">\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2 class=\"fw-bold display-5\">{{heading}}</h2>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead\">{{subtitle}}\n\t\t\t\t\t</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block d-grid gap-2 d-md-flex justify-content-md-start\"><a class=\"btn btn-primary px-4 me-md-2\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t<a class=\"btn btn-outline-secondary px-4\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t\t\t</div>\n\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Responsive left-aligned hero with image"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-landscape-image",
+            "name": "Hero with Landscape image",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container\">\n\t<div class=\"row align-items-center\">\n\t\t<div class=\"col-12 col-md-6 col-xl-7 mb-lg-0 py-5 py-md-6\">\n\t\t\t<div class=\"lc-block mb-3 mb-md-5 lh-1\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"rfs-30 text-primary\">{{heading}}</h1>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-lg btn-dark\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t\t<div class=\"col-12 col-md-6 col-xl-5\">\n\t\t\t<div class=\"lc-block px-md-4 px-lg-5 lh-lg\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"rfs-7\"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc et metus id ligula malesuada placerat sit amet quis enim.</p>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n\t<div class=\"row\">\n\t\t<div class=\"col-md-12 g-0\">\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a href=\"#\">\n\t\t\t\t\t<img class=\"img-fluid w-100\" src=\"{{image_url}}\" alt=\"Photo by Sandro Katalina\" style=\"object-fit:cover;\nmax-height:35vh\">\n\t\t\t\t</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n\t<div class=\"row mt-3\">\n\t\t<div class=\"col-md-12 d-flex justify-content-center align-items-baseline\">\n\t\t\t<div class=\"lc-block py-4 me-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h4 class=\"fw-bolder\">2016</h4>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<div class=\"lc-block py-4\">\n\n\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"placeholder.mp4\" version=\"1.1\" width=\"2em\" height=\"2em\" viewBox=\"0 0 24 24\" style=\"\" lc-helper=\"svg-icon\" fill=\"currentColor\">\n\t\t\t\t\t<path d=\"M23,12L19,16V13H6.83C6.42,14.17 5.31,15 4,15A3,3 0 0,1 1,12A3,3 0 0,1 4,9C5.31,9 6.42,9.83 6.83,11H19V8L23,12Z\"></path>\n\t\t\t\t</svg>\n\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<div class=\"lc-block py-4 ms-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h4 class=\"fw-bolder\"> 2021</h4>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "More Info"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "border-hero-with-cropped-image-and-shadows",
+            "name": "Border hero with cropped image and shadows",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container my-5\">\n\t<div class=\"row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg\">\n\t\t<div class=\"col-lg-7 p-3 p-lg-5 pt-lg-3\">\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2 class=\"fw-bold display-4\">{{heading}}<p></p>\n\t\t\t\t\t\t<p></p>\n\t\t\t\t\t</h2>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead\">{{subtitle}}\n\t\t\t\t\t</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block d-grid gap-2 d-md-flex justify-content-md-start\"><a class=\"btn btn-primary px-4 me-md-2\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t<a class=\"btn btn-outline-secondary px-4\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg\">\n\t\t\t<div class=\"lc-block\"><img class=\"rounded-start w-100\" src=\"{{image_url}}\" alt=\"Photo by Diego PH\" width=\"720\"></div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Border hero with cropped image and shadows&nbsp;"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-image-overlap",
+            "name": "Hero with Image overlap",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container\">\n\t<div class=\"row flex-lg-row-reverse align-items-center bg-light col-xxl-10 mx-auto py-4\">\n\t\t<div class=\"col-lg-4 ms-lg-4\">\n\t\t\t<div style=\"\" class=\"lc-block mb-4\">\n\t\t\t\t<img class=\"img-fluid shadow\" src=\"{{image_url}}\" alt=\"Photo by Kaloyan Draganov\">\n\t\t\t</div><!-- /lc-block -->\n\t\t</div>\n\t\t<div class=\"col-lg-7 ps-lg-4\">\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"rfs-30 fw-bold\">{{heading}}</h1>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead\"> {{subtitle}}</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-primary btn-lg\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc et metus id ligula malesuada placerat sit"
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Learn more"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "hero-with-vertical-social-links",
+            "name": "Hero with vertical social links",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container\">\n\t<div class=\"row py-5\">\n\t\t<div class=\"col-lg-1 d-none d-lg-flex align-items-center\">\n\t\t\t<div class=\"lc-block d-flex\" style=\"writing-mode: vertical-rl; transform:rotate(180deg)\">\n\t\t\t\t<a class=\"btn btn-link my-2 text-dark text-decoration-none\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t<a class=\"btn btn-link my-4 text-dark text-decoration-none\" href=\"#\" role=\"button\">Twitter</a>\n\t\t\t\t<a class=\"btn btn-link my-2 text-dark text-decoration-none\" href=\"#\" role=\"button\">Youtube</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t\t<div class=\"col-sm-6 d-flex d-lg-none flex-sm-column align-items-center justify-content-around mb-4 mb-sm-0\">\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-link text-dark text-decoration-none\" href=\"#\" role=\"button\">Facebook</a>\n\n\t\t\t</div>\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-link text-dark text-decoration-none\" href=\"#\" role=\"button\">Twitter</a>\n\n\t\t\t</div>\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-link text-dark text-decoration-none\" href=\"#\" role=\"button\">Youtube</a>\n\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"col-lg-4 col-sm-6\">\n\t\t\t<div class=\"lc-block ratio ratio-1x1\">\n\t\t\t\t<img style=\"object-fit:cover\" class=\"img-fluid\" src=\"{{image_url}}\" alt=\"Photo by Atikh Bana\">\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t\t<div class=\"col-lg-4 offset-lg-1\">\n\t\t\t<div class=\"lc-block my-5\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2 class=\"rfs-25\">{{heading}}</h2>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block my-5\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc et metus id ligula malesuada placerat sit amet quis.</p>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-primary btn-lg\" href=\"#\" role=\"button\">Contact Us</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Nunc et metus id ligula malesuada."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Facebook"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "section-with-intro-image-and-overlying-container",
+            "name": "Section with intro image and overlying container",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid g-0\">\n\t<img style=\"max-height: 400px;object-fit: cover;\" class=\"img-fluid w-100 min-vh-25 min-vh-md-50 mb-n7\" src=\"{{image_url}}\" srcset=\"\" sizes=\"\" width=\"\" height=\"\" alt=\"Photo by Irene Dávila\">\n</div>\n<div class=\"container p-5 bg-body mt-md-n6 position-relative rounded\">\n\t<div class=\"row\">\n\t\t<div class=\"col-md-4 text-center align-self-center\">\n\t\t\t<div class=\"lc-block border-lg-end border-2 \">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"display-4 text-secondary\">{{heading}}</p>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t\t<div class=\"col-md-8\">\n\t\t\t<div class=\"lc-block \">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"display-4\">Think different and create a wonderful kind of digital agency.</p>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n\t<div class=\"row\">\n\t\t<div class=\"col-md-9 offset-md-1\">\n\t\t\t<div class=\"lc-block mt-5\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead text-secondary\"> {{subtitle}}&nbsp;</p>\n\t\t\t\t\t<p class=\"lead text-secondary\">Ut porta lacus eget nisi fermentum lobortis. Vestibulum facilisis tempor\n\t\t\t\t\t\tipsum, ut rhoncus magna ultricies laoreet. Proin vehicula erat eget libero accumsan iaculis. </p>\n\t\t\t\t</div>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div><!-- /col -->\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "WHY?"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc et metus id ligula malesuada placerat sit amet quis enim. Aliquam erat volutpat. In pellentesque scelerisque auctor."
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "jumbotron-2",
+            "name": "Jumbotron",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"py-5 bg-transparent text-center w-100\">\n\t<h1 editable=\"inline\" class=\"display-1\">{{heading}}</h1>\n\t<div editable=\"rich\">\n\t\t<p class=\"lead\">{{subtitle}}</p>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Jumbotron"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "This is a modified jumbotron that occupies the entire horizontal space of its parent."
+                }
+            ]
+        },
+        {
+            "key": "image-text",
+            "name": "Image & Text",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid\">\n \t<div class=\"row align-items-center\">\n \t\t<div class=\"col-md-10 mx-auto col-xl-5 mb-4\">\n \t\t\t<div class=\"lc-block\">\n \t\t\t\t<img class=\"img-fluid\" src=\"{{image_url}}\" srcset=\"\" sizes=\"\" width=\"\" height=\"\" alt=\"Photo by Alessandro Di Credico\" loading=\"lazy\">\n \t\t\t</div>\n \t\t</div>\n \t\t<div class=\"col-12 col-xl-5 mx-auto\" style=\"\">\n\n \t\t\t<div class=\"lc-block mb-2\">\n \t\t\t\t<svg width=\"3em\" height=\"3em\" viewBox=\"0 0 16 16\" lc-helper=\"svg-icon\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\">\n \t\t\t\t\t<path fill-rule=\"evenodd\" d=\"M2.678 11.894a1 1 0 0 1 .287.801 10.97 10.97 0 0 1-.398 2c1.395-.323 2.247-.697 2.634-.893a1 1 0 0 1 .71-.074A8.06 8.06 0 0 0 8 14c3.996 0 7-2.807 7-6 0-3.192-3.004-6-7-6S1 4.808 1 8c0 1.468.617 2.83 1.678 3.894zm-.493 3.905a21.682 21.682 0 0 1-.713.129c-.2.032-.352-.176-.273-.362a9.68 9.68 0 0 0 .244-.637l.003-.01c.248-.72.45-1.548.524-2.319C.743 11.37 0 9.76 0 8c0-3.866 3.582-7 8-7s8 3.134 8 7-3.582 7-8 7a9.06 9.06 0 0 1-2.347-.306c-.52.263-1.639.742-3.468 1.105z\"></path>\n \t\t\t\t\t<path d=\"M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0z\"></path>\n \t\t\t\t</svg>\n \t\t\t</div>\n\n \t\t\t<div class=\"lc-block mb-3 me-lg-5\">\n \t\t\t\t<div editable=\"rich\">\n \t\t\t\t\t<h1 class=\"fw-bolder\">{{heading}}</h1>\n \t\t\t\t\t<p class=\"lead\">{{subtitle}}</p>\n \t\t\t\t</div>\n \t\t\t</div>\n \t\t\t<div class=\"lc-block d-grid gap-3 d-lg-block\">\n \t\t\t\t<a class=\"btn btn-primary mt-2\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n \t\t\t\t<a class=\"btn btn-outline-primary mt-2\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n \t\t\t</div>\n\n \t\t</div>\n \t</div>\n </div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Hello World!"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing\n \t\t\t\t\t\telit. Nullam tincidunt ac augue suscipit rhoncus. Donec ante erat, hendrerit sed eleifend et, dapibus at leo. Mauris bibendum mi ut dui sagittis volutpat."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "fullpage-image-split-2-2",
+            "name": "Fullpage Image Split",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid overflow-hidden p-0\">\n\t<div class=\"row g-0\">\n\t\t<div class=\"col-md-6 order-md-2\">\n\t\t\t<div class=\"lc-block\"><img class=\"w-100 min-vh-md-100\" src=\"{{image_url}}\" srcset=\"placeholder.mp4\" sizes=\"(max-width: 1080px) 100vw, 1080px\" width=\"1080\" height=\"768\" alt=\"Photo by Toa Heftiba\" style=\"object-fit:cover;object-position:center\"></div>\n\t\t</div>\n\t\t<div class=\"col-md-6 order-md-1 my-auto text-center\" style=\"padding:10vw\">\n\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2>{{heading}}</h2>\n\t\t\t\t\t<p class=\"lead\">{{subtitle}} </p>\n\n\t\t\t\t</div>\n\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div>\n\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Hello World!"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing\n\t\t\t\t\t\telit. Nullam tincidunt enim ac augue suscipit rhoncus. Donec ante erat, hendrerit\n\t\t\t\t\t\tsed\n\t\t\t\t\t\teleifend et, dapibus at leo. Mauris bibendum mi ut dui sagittis volutpat."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "fullpage-video-split",
+            "name": "Fullpage Video Split",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid overflow-hidden p-0\">\n\t<div class=\"row g-0\">\n\t\t<div class=\"col-md-6 order-md-2\">\n\t\t\t<div class=\"card\" lc-helper=\"video-bg\">\n\t\t\t\t<video class=\"min-vh-100\" autoplay=\"\" preload=\"\" muted=\"\" loop=\"\" playsinline=\"\" style=\"object-fit: cover; object-position: 50% 50%;\">\n\t\t\t\t\t<!-- adjust object-position to tweak cropping on mobile -->\n\t\t\t\t\t<source src=\"{{video_url}}\" type=\"video/mp4\">\n\t\t\t\t</video>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"col-md-6 order-md-1 my-auto text-center\" style=\"padding:10vw\">\n\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2>{{heading}}</h2>\n\t\t\t\t\t<p class=\"lead\">{{subtitle}} </p>\n\n\t\t\t\t</div>\n\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div><!-- /lc-block -->\n\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Hello World!"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing\n\t\t\t\t\t\telit. Nullam tincidunt enim ac augue suscipit rhoncus. Donec ante erat, hendrerit sed\n\t\t\t\t\t\teleifend et, dapibus at leo. Mauris bibendum mi ut dui sagittis volutpat."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "video_url",
+                    "type": "video",
+                    "label": "Video URL (MP4)",
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "key": "centered-intro",
+            "name": "Centered Intro",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"d-flex min-vh-100\">\n\t<div class=\"container align-self-center\">\n\n\t\t<div class=\"row justify-content-center\">\n\n\t\t\t<div class=\"col-12 col-lg-8 col-xl-6 text-center\">\n\n\t\t\t\t<div class=\"lc-block mb-2\">\n\t\t\t\t\t<img class=\"img-fluid w-75\" alt=\"Photo by Sebastian Pichler\" src=\"{{image_url}}\">\n\t\t\t\t\t</div>\n\t\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t\t<div editable=\"rich\">\n\n\t\t\t\t\t\t<h2>{{heading}}</h2>\n\n\t\t\t\t\t\t<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a lacus est.\n\t\t\t\t\t\t\tEtiam diam metus, lobortis non augue at, placerat viverra risus. Cras ornare\n\t\t\t\t\t\t\tfaucibus laoreet. Aenean vel nisi in ipsum congue fermentum et ut arcu. Proin leo\n\t\t\t\t\t\t\tdiam,\n\t\t\t\t\t\t\tvulputate eu tellus ac, mattis cursus nunc.</p>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"lc-block\">\n\t\t\t\t\t<a class=\"btn btn-primary\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t</div>\n\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps over."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "image_url",
+                    "type": "image",
+                    "label": "Image",
+                    "default": "placeholder.jpg"
+                }
+            ]
+        },
+        {
+            "key": "text-embed-2",
+            "name": "Text & Embed",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"container-fluid\">\n\t<div class=\"row\">\n\t\t<div class=\"col-md-7\" style=\"padding:10vw\">\n\t\t\t<div class=\"lc-block text-uppercase\">\n\n\t\t\t\t<p editable=\"inline\" class=\"mb-0\" style=\"letter-spacing:5px\">Lorem</p>\n\n\t\t\t</div><!-- /lc-block -->\n\n\t\t\t<div class=\"lc-block me-lg-5\">\n\t\t\t\t<div editable=\"rich\" class=\"\">\n\t\t\t\t\t<h1>{{heading}}</h1>\n\t\t\t\t\t<p>{{description}}</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-primary mt-2\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t\t<a class=\"btn btn-outline-primary mt-2\" href=\"{{button2_url}}\" role=\"button\">{{button2_text}}</a>\n\t\t\t</div><!-- /lc-block -->\n\t\t</div>\n\t\t<div class=\"col-md-5 my-auto p-5\">\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<div class=\"ratio ratio-16x9\" lc-helper=\"video-embed\">\n\t\t\t\t\t<iframe src=\"{{embed_url}}\" allowfullscreen></iframe>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Lorem ipsum dolor sit amet"
+                },
+                {
+                    "key": "description",
+                    "type": "textarea",
+                    "label": "Description",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam tincidunt ac augue suscipit rhoncus. Donec ante erat, hendrerit sed eleifend et, dapibus at leo."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "button2_text",
+                    "label": "Button 2 Text",
+                    "type": "text",
+                    "default": "Click me, I'm a button"
+                },
+                {
+                    "key": "button2_url",
+                    "label": "Button 2 URL",
+                    "type": "url",
+                    "default": "#"
+                },
+                {
+                    "key": "embed_url",
+                    "type": "embed",
+                    "label": "Embed URL (YouTube, Vimeo, etc.)",
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "key": "cover-with-background-image",
+            "name": "Cover with Background Image",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"d-flex min-vh-100\" lc-helper=\"background\" style=\"\">\n\t<div class=\"align-self-center text-center text-light col-md-8 offset-md-2\">\n\t\t<div class=\"lc-block mb-4\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<h1 class=\"display-1 fw-bolder\">{{heading}}</h1>\n\t\t\t</div>\n\t\t</div>\n\n\t\t<div class=\"lc-block\">\n\t\t\t<div editable=\"rich\">\n\t\t\t\t<p class=\"lead\">{{subtitle}}</p>\n\n\t\t\t\t<p class=\"lead\">Sim in vestibulum metus pulvinar sit amet.\n\n\t\t\t\t</p>\n\n\t\t\t</div>\n\t\t</div>\n\n\t\t<div class=\"lc-block\">\n\t\t\t<svg onclick=\"if (!document.querySelector('body').classList.contains('livecanvas-is-editing') ) this.closest('section').nextElementSibling.scrollIntoView({ behavior: 'smooth'  });\" width=\"4em\" height=\"4em\" viewBox=\"0 0 16 16\" class=\"text-light\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" lc-helper=\"svg-icon\">\n\t\t\t\t<path fill-rule=\"evenodd\" d=\"M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z\"></path>\n\t\t\t\t<path fill-rule=\"evenodd\" d=\"M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4z\"></path>\n\t\t\t</svg>\n\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "With Love and Respect"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin faucibus porttitor dui."
+                }
+            ]
+        },
+        {
+            "key": "video-background-cover-2",
+            "name": "Video Background Cover",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<div class=\"position-relative overflow-hidden\">\n\t<div class=\"d-flex min-vh-100\" lc-helper=\"video-bg\">\n\t\t<video style=\"z-index:1;object-fit: cover; object-position: 50% 50%;\" class=\"position-absolute w-100 min-vh-100\" autoplay=\"\" preload=\"\" muted=\"\" loop=\"\" playsinline=\"\">\n\t\t\t<!-- adjust object-position to tweak cropping on mobile -->\n\t\t\t<source src=\"{{video_url}}\" type=\"video/mp4\">\n\t\t</video>\n\t\t<div style=\"z-index:2\" class=\"align-self-center text-center text-light col-md-8 offset-md-2\">\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h1 class=\"display-1 fw-bolder\">{{heading}}</h1>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead\">{{subtitle}}</p>\n\n\t\t\t\t\t<p class=\"lead\">Sim in vestibulum metus pulvinar sit amet.\n\n\t\t\t\t\t</p>\n\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<svg onclick=\"this.closest('section').nextElementSibling.scrollIntoView({ behavior: 'smooth'  });\" width=\"4em\" height=\"4em\" viewBox=\"0 0 16 16\" lc-helper=\"svg-icon\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" style=\"\">\n\t\t\t\t\t<path fill-rule=\"evenodd\" d=\"M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z\"></path>\n\t\t\t\t\t<path fill-rule=\"evenodd\" d=\"M8 4a.5.5 0 0 1 .5.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5A.5.5 0 0 1 8 4z\"></path>\n\t\t\t\t</svg>\n\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "With Love and Respect"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin faucibus porttitor dui."
+                },
+                {
+                    "key": "video_url",
+                    "type": "video",
+                    "label": "Video URL (MP4)",
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "key": "countdown-2-2",
+            "name": "Countdown",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<!-- lc-needs-hard-refresh -->\n<div class=\"container-fluid overflow-hidden p-0\">\n\t<div class=\"row g-0\">\n\t\t<div lc-helper=\"background\" class=\"col-md-6 order-md-2 \" style=\"\">\n\n\t\t</div>\n\t\t<div class=\"col-md-6 order-md-1 my-auto text-center\" style=\"padding:10vw\">\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<div editable=\"rich\">\n\n\t\t\t\t\t<h2>{{heading}}</h2>\n\n\t\t\t\t\t<p>{{subtitle}}</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\n\t\t\t<div class=\"lc-block mb-3\">\n\t\t\t\t<p class=\"display-4 text-primary\" id=\"demo\"></p>\n\t\t\t</div>\n\n\t\t\t<!-- /lc-block -->\n\t\t\t<script>\n    // Set the date we're counting down to\n    var countDownDate = new Date(\"{{countdown_target}}\").getTime();\n    \n    // Update the count down every 1 second\n    var x = setInterval(function() {\n    \n      // Get todays date and time\n      var now = new Date().getTime();\n    \n      // Find the distance between now and the count down date\n      var distance = countDownDate - now;\n    \n      // Time calculations for days, hours, minutes and seconds\n      var days = Math.floor(distance / (1000 * 60 * 60 * 24));\n      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));\n      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));\n      var seconds = Math.floor((distance % (1000 * 60)) / 1000);\n    \n      // Display the result in the element with id=\"demo\"\n      document.getElementById(\"demo\").innerHTML = days + \"d \" + hours + \"h \"\n      + minutes + \"m \" + seconds + \"s \";\n    \n      // If the count down is finished, write some text \n      if (distance < 0) {\n        clearInterval(x);\n        document.getElementById(\"demo\").innerHTML = \"EXPIRED\";\n      }\n    }, 1000);\n    </script>\n\t\t</div>\n\t</div>\n</div>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "Opening soon"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle",
+                    "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+                },
+                {
+                    "key": "countdown_target",
+                    "type": "datetime",
+                    "label": "Countdown Target Date & Time",
+                    "default": "2029-01-05T15:37:25"
+                }
+            ]
+        },
+        {
+            "key": "countdown-web-component",
+            "name": "Countdown Web Component",
+            "category": "hero",
+            "thumbnail": "",
+            "html": "<section>\n\t<div class=\"container text-center py-5 mb-4 \">\n\t\t<div class=\"p-5 mb-4 lc-block\">\n\t\t\t<div class=\"lc-block mb-4\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<h2 class=\"fw-bold display-2\">{{heading}}</h2>\n\t\t\t\t\t<h2 class=\"fw-bold display-2\">over the lazy dog<br></h2>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block mb-5\">\n\t\t\t\t<div editable=\"rich\">\n\t\t\t\t\t<p class=\"lead\">Using a series of utilities, you can create this jumbotron.<br>just like the one in previous versions of Bootstrap.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block mb-2\">\n\t\t\t\t<countdown-timer class=\"display-2\" end-time=\"{{countdown_target}}\"></countdown-timer>\n\n\t\t\t\t<script>\n\t\t\t\t\t//lc-needs-hard-refresh\n\t\t\t        customElements.define('countdown-timer', class extends HTMLElement {\n\t\t\t            connectedCallback() {\n\t\t\t                const end = new Date(this.getAttribute('end-time'));\n\t\t\t                if (isNaN(end)) return this.textContent = 'Invalid date';\n\t\t\t                const update = () => {\n\t\t\t                    const diff = Math.max(0, end - new Date()), s = Math.floor(diff / 1000);\n\t\t\t                    this.textContent = diff\n\t\t\t                        ? `${~~(s / 86400)}d ${~~((s % 86400) / 3600)}h ${~~((s % 3600) / 60)}m ${s % 60}s`\n\t\t\t                        : (clearInterval(timer), 'Time is up!');\n\t\t\t                };\n\t\t\t                const timer = setInterval(update, 1000);\n\t\t\t                update();\n\t\t\t            }\n\t\t\t        });\n\t\t\t   </script>\n\t\t\t</div>\n\t\t\t<div class=\"lc-block\">\n\t\t\t\t<a class=\"btn btn-link btn-sm\" href=\"{{button_url}}\" role=\"button\">{{button_text}}</a>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</section>",
+            "fields": [
+                {
+                    "key": "heading",
+                    "type": "text",
+                    "label": "Main Heading",
+                    "default": "The quick brown fox jumps"
+                },
+                {
+                    "key": "subtitle",
+                    "type": "textarea",
+                    "label": "Subtitle Text",
+                    "default": "Using a series of utilities, you can create this jumbotron.just like the one in previous versions of Bootstrap."
+                },
+                {
+                    "key": "button_text",
+                    "type": "text",
+                    "label": "Button Text",
+                    "default": "Learn more"
+                },
+                {
+                    "key": "button_url",
+                    "type": "text",
+                    "label": "Button URL",
+                    "default": "#"
+                },
+                {
+                    "key": "countdown_target",
+                    "type": "datetime",
+                    "label": "Countdown Target Date & Time",
+                    "default": "2026-12-31T23:59:59"
+                }
+            ]
+        }
+    ]
+}

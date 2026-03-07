@@ -1,0 +1,34 @@
+{
+  "sections": [
+    {
+      "key": "pricing-3col",
+      "name": "Pricing Plans",
+      "category": "pricing",
+      "thumbnail": "https://placehold.co/400x250/6366f1/white?text=Pricing",
+      "html": "<style>.sb-badge-empty{display:none;}</style>\n<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n      <p class=\"lead text-muted\">{{subheading}}</p>\n    </div>\n    <div class=\"row g-4 justify-content-center\">\n      {{#plans}}\n      <div class=\"col-md-4\">\n        <div class=\"card h-100 border p-4 text-center\">\n          <div class=\"mb-1\" style=\"min-height:26px;\"><span class=\"badge bg-primary\">{{badge}}</span></div>\n          <h5 class=\"fw-bold mt-1\">{{name}}</h5>\n          <div class=\"display-4 fw-bold my-3\">{{price}}</div>\n          <p class=\"text-muted mb-4\">{{description}}</p>\n          <a href=\"{{button_url}}\" class=\"btn btn-outline-primary btn-lg mt-auto\">{{button_text}}</a>\n        </div>\n      </div>\n      {{/plans}}\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Simple, Transparent Pricing"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Choose the plan that works best for you"},
+        {
+          "key": "plans",
+          "type": "repeater",
+          "label": "Pricing Plans",
+          "fields": [
+            {"key": "name", "type": "text", "label": "Plan Name", "default": "Starter"},
+            {"key": "price", "type": "text", "label": "Price", "default": "$9/mo"},
+            {"key": "description", "type": "textarea", "label": "Description", "default": "Perfect for personal projects and small websites."},
+            {"key": "button_text", "type": "text", "label": "Button Text", "default": "Get Started"},
+            {"key": "button_url", "type": "url", "label": "Button URL", "default": "#"},
+            {"key": "badge", "type": "text", "label": "Badge (e.g. POPULAR, leave blank to hide)", "default": ""}
+          ],
+          "default": [
+            {"name": "Starter", "price": "$9/mo", "description": "Perfect for personal projects and small websites.", "button_text": "Choose Starter", "button_url": "#", "badge": ""},
+            {"name": "Professional", "price": "$29/mo", "description": "Ideal for growing businesses and agencies.", "button_text": "Choose Professional", "button_url": "#", "badge": "POPULAR"},
+            {"name": "Enterprise", "price": "$99/mo", "description": "Full-featured solution for large teams.", "button_text": "Choose Enterprise", "button_url": "#", "badge": ""}
+          ]
+        },
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#f8fafc"}
+      ]
+    }
+  ]
+}

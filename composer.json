@@ -1,0 +1,39 @@
+{
+    "name": "binod/bootstrap-snippet",
+    "description": "A Laravel page builder with configurable Bootstrap 5 sections from LiveCanvas library",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Binod Giri",
+            "email": "binod.giri@siddhamahayogacademy.org"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Binod\\BootstrapSnippet\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Binod\\BootstrapSnippet\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Binod\\BootstrapSnippet\\BootstrapSnippetServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

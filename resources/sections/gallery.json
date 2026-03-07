@@ -1,0 +1,33 @@
+{
+  "sections": [
+    {
+      "key": "gallery-grid",
+      "name": "Image Gallery Grid",
+      "category": "gallery",
+      "thumbnail": "https://placehold.co/400x250/84cc16/white?text=Gallery",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n      <p class=\"lead text-muted\">{{subheading}}</p>\n    </div>\n    <div class=\"row g-4\">\n      {{#images}}\n      <div class=\"col-lg-4 col-md-6\">\n        <img src=\"{{image_url}}\" alt=\"{{caption}}\" class=\"img-fluid rounded-3 shadow-sm w-100\" style=\"height: 250px; object-fit: cover;\">\n      </div>\n      {{/images}}\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Our Gallery"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "A showcase of our best work"},
+        {
+          "key": "images",
+          "type": "repeater",
+          "label": "Gallery Images",
+          "fields": [
+            {"key": "image_url", "type": "image", "label": "Image URL", "default": "https://placehold.co/600x400/e2e8f0/475569?text=Gallery"},
+            {"key": "caption", "type": "text", "label": "Caption / Alt text", "default": "Gallery image"}
+          ],
+          "default": [
+            {"image_url": "https://placehold.co/600x400/e2e8f0/475569?text=Gallery+1", "caption": "Gallery image 1"},
+            {"image_url": "https://placehold.co/600x400/dbeafe/1e40af?text=Gallery+2", "caption": "Gallery image 2"},
+            {"image_url": "https://placehold.co/600x400/dcfce7/166534?text=Gallery+3", "caption": "Gallery image 3"},
+            {"image_url": "https://placehold.co/600x400/fef3c7/92400e?text=Gallery+4", "caption": "Gallery image 4"},
+            {"image_url": "https://placehold.co/600x400/fce7f3/9d174d?text=Gallery+5", "caption": "Gallery image 5"},
+            {"image_url": "https://placehold.co/600x400/f0fdf4/166534?text=Gallery+6", "caption": "Gallery image 6"}
+          ]
+        },
+        {"key": "bg_color", "type": "color", "label": "Background", "default": "#ffffff"}
+      ]
+    }
+  ]
+}

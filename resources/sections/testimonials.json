@@ -1,0 +1,47 @@
+{
+  "sections": [
+    {
+      "key": "testimonials-cards",
+      "name": "Testimonial Cards",
+      "category": "testimonials",
+      "thumbnail": "https://placehold.co/400x250/14b8a6/white?text=Testimonials",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\">{{heading}}</h2>\n      <p class=\"lead text-muted\">{{subheading}}</p>\n    </div>\n    <div class=\"row g-4\">\n      {{#testimonials}}\n      <div class=\"col-md-4\">\n        <div class=\"card h-100 border-0 shadow-sm p-4\">\n          <div class=\"mb-3 text-warning\">&#9733;&#9733;&#9733;&#9733;&#9733;</div>\n          <p class=\"text-muted mb-4\">{{quote}}</p>\n          <div class=\"d-flex align-items-center mt-auto\">\n            <img src=\"{{avatar}}\" alt=\"{{name}}\" class=\"rounded-circle me-3\" width=\"48\" height=\"48\" style=\"object-fit:cover;\">\n            <div>\n              <strong>{{name}}</strong>\n              <div class=\"text-muted small\">{{role}}</div>\n            </div>\n          </div>\n        </div>\n      </div>\n      {{/testimonials}}\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "What Our Customers Say"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Real feedback from real users"},
+        {
+          "key": "testimonials",
+          "type": "repeater",
+          "label": "Testimonials",
+          "fields": [
+            {"key": "quote", "type": "textarea", "label": "Quote", "default": "This tool has completely transformed how we build landing pages. Incredible quality!"},
+            {"key": "avatar", "type": "image", "label": "Avatar URL", "default": "https://placehold.co/48x48/6366f1/white?text=?"},
+            {"key": "name", "type": "text", "label": "Name", "default": "Jane Doe"},
+            {"key": "role", "type": "text", "label": "Role / Company", "default": "CEO, TechCo"}
+          ],
+          "default": [
+            {"quote": "This tool has completely transformed how we build landing pages. Incredible quality!", "avatar": "https://placehold.co/48x48/6366f1/white?text=JD", "name": "Jane Doe", "role": "CEO, TechCo"},
+            {"quote": "The drag and drop builder is so intuitive. We saved weeks of development time.", "avatar": "https://placehold.co/48x48/10b981/white?text=JS", "name": "John Smith", "role": "CTO, StartupXYZ"},
+            {"quote": "Beautiful templates and easy customization. Exactly what we needed.", "avatar": "https://placehold.co/48x48/f59e0b/white?text=AW", "name": "Alice Wong", "role": "Designer, CreativeStudio"}
+          ]
+        },
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#f0fdf4"}
+      ]
+    },
+    {
+      "key": "testimonials-large",
+      "name": "Large Testimonial",
+      "category": "testimonials",
+      "thumbnail": "https://placehold.co/400x250/a855f7/white?text=Large+Quote",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"text-center py-5 mx-auto\" style=\"max-width: 800px;\">\n      <div class=\"mb-4\" style=\"font-size: 4rem; color: {{accent_color}}; line-height: 1;\">&#8220;</div>\n      <p class=\"display-6 fw-light mb-5\">{{quote}}</p>\n      <div class=\"d-flex align-items-center justify-content-center\">\n        <img src=\"{{avatar}}\" alt=\"Avatar\" class=\"rounded-circle me-3\" width=\"64\" height=\"64\" style=\"object-fit:cover;\">\n        <div class=\"text-start\">\n          <strong class=\"d-block\">{{name}}</strong>\n          <span class=\"text-muted\">{{role}}</span>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "quote", "type": "textarea", "label": "Quote", "default": "This is hands down the best page builder I have ever used. The quality of sections is outstanding."},
+        {"key": "avatar", "type": "image", "label": "Avatar", "default": "https://placehold.co/64x64/a855f7/white?text=MJ"},
+        {"key": "name", "type": "text", "label": "Name", "default": "Michael Johnson"},
+        {"key": "role", "type": "text", "label": "Role", "default": "Founder, Digital Agency"},
+        {"key": "accent_color", "type": "color", "label": "Quote Color", "default": "#a855f7"},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#faf5ff"}
+      ]
+    }
+  ]
+}

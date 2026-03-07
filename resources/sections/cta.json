@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "key": "cta-centered",
+      "name": "Centered CTA",
+      "category": "cta",
+      "thumbnail": "https://placehold.co/400x250/ec4899/white?text=CTA+Centered",
+      "html": "<section class=\"py-5\" style=\"background: linear-gradient(135deg, {{bg_color_1}}, {{bg_color_2}});\">\n  <div class=\"container text-center py-5\">\n    <h2 class=\"display-5 fw-bold text-white mb-4\" data-bs-field=\"heading\">{{heading}}</h2>\n    <p class=\"lead text-white opacity-75 mb-5 mx-auto\" style=\"max-width: 600px;\" data-bs-field=\"description\">{{description}}</p>\n    <div class=\"d-flex gap-3 justify-content-center\">\n      <a href=\"{{btn_primary_url}}\" class=\"btn btn-light btn-lg px-5\" data-bs-field=\"btn_primary_text\">{{btn_primary_text}}</a>\n      <a href=\"{{btn_secondary_url}}\" class=\"btn btn-outline-light btn-lg px-5\" data-bs-field=\"btn_secondary_text\">{{btn_secondary_text}}</a>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Ready to Get Started?"},
+        {"key": "description", "type": "textarea", "label": "Description", "default": "Join thousands of creators who build beautiful websites every day."},
+        {"key": "btn_primary_text", "type": "text", "label": "Primary Button", "default": "Start Free Trial"},
+        {"key": "btn_primary_url", "type": "url", "label": "Primary URL", "default": "#"},
+        {"key": "btn_secondary_text", "type": "text", "label": "Secondary Button", "default": "Contact Sales"},
+        {"key": "btn_secondary_url", "type": "url", "label": "Secondary URL", "default": "#"},
+        {"key": "bg_color_1", "type": "color", "label": "Gradient Start", "default": "#ec4899"},
+        {"key": "bg_color_2", "type": "color", "label": "Gradient End", "default": "#8b5cf6"}
+      ]
+    },
+    {
+      "key": "cta-with-image",
+      "name": "CTA with Image",
+      "category": "cta",
+      "thumbnail": "https://placehold.co/400x250/f97316/white?text=CTA+Image",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"row align-items-center g-5\">\n      <div class=\"col-lg-6\">\n        <img src=\"{{image}}\" alt=\"CTA\" class=\"img-fluid rounded-4 shadow\" data-bs-field=\"image\">\n      </div>\n      <div class=\"col-lg-6\">\n        <h2 class=\"display-5 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h2>\n        <p class=\"lead text-muted mb-4\" data-bs-field=\"description\">{{description}}</p>\n        <a href=\"{{btn_url}}\" class=\"btn btn-warning btn-lg px-5\" data-bs-field=\"btn_text\">{{btn_text}}</a>\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Take Your Business to the Next Level"},
+        {"key": "description", "type": "textarea", "label": "Description", "default": "Our platform helps you create professional landing pages that convert visitors into customers."},
+        {"key": "btn_text", "type": "text", "label": "Button Text", "default": "Get Started Today"},
+        {"key": "btn_url", "type": "url", "label": "Button URL", "default": "#"},
+        {"key": "image", "type": "image", "label": "CTA Image", "default": "https://placehold.co/600x400/fed7aa/9a3412?text=CTA+Image"},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#fffbeb"}
+      ]
+    }
+  ]
+}

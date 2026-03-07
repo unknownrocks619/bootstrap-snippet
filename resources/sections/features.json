@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "key": "features-3col",
+      "name": "Three Column Features",
+      "category": "features",
+      "thumbnail": "https://placehold.co/400x250/3b82f6/white?text=3+Col+Features",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\" data-bs-field=\"heading\">{{heading}}</h2>\n      <p class=\"lead text-muted\" data-bs-field=\"subheading\">{{subheading}}</p>\n    </div>\n    <div class=\"row g-4\">\n      <div class=\"col-md-4\">\n        <div class=\"card h-100 border-0 shadow-sm p-4 text-center\">\n          <div class=\"mb-3\"><span style=\"font-size: 3rem;\">{{icon_1}}</span></div>\n          <h5 class=\"fw-bold\" data-bs-field=\"title_1\">{{title_1}}</h5>\n          <p class=\"text-muted\" data-bs-field=\"desc_1\">{{desc_1}}</p>\n        </div>\n      </div>\n      <div class=\"col-md-4\">\n        <div class=\"card h-100 border-0 shadow-sm p-4 text-center\">\n          <div class=\"mb-3\"><span style=\"font-size: 3rem;\">{{icon_2}}</span></div>\n          <h5 class=\"fw-bold\" data-bs-field=\"title_2\">{{title_2}}</h5>\n          <p class=\"text-muted\" data-bs-field=\"desc_2\">{{desc_2}}</p>\n        </div>\n      </div>\n      <div class=\"col-md-4\">\n        <div class=\"card h-100 border-0 shadow-sm p-4 text-center\">\n          <div class=\"mb-3\"><span style=\"font-size: 3rem;\">{{icon_3}}</span></div>\n          <h5 class=\"fw-bold\" data-bs-field=\"title_3\">{{title_3}}</h5>\n          <p class=\"text-muted\" data-bs-field=\"desc_3\">{{desc_3}}</p>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Section Heading", "default": "Why Choose Us"},
+        {"key": "subheading", "type": "textarea", "label": "Section Subheading", "default": "Everything you need to build amazing websites"},
+        {"key": "icon_1", "type": "text", "label": "Icon 1 (emoji)", "default": "\u26a1"},
+        {"key": "title_1", "type": "text", "label": "Feature 1 Title", "default": "Lightning Fast"},
+        {"key": "desc_1", "type": "textarea", "label": "Feature 1 Description", "default": "Optimized for speed and performance right out of the box."},
+        {"key": "icon_2", "type": "text", "label": "Icon 2 (emoji)", "default": "\ud83c\udf1f"},
+        {"key": "title_2", "type": "text", "label": "Feature 2 Title", "default": "Beautiful Design"},
+        {"key": "desc_2", "type": "textarea", "label": "Feature 2 Description", "default": "Professionally crafted sections that look stunning on any device."},
+        {"key": "icon_3", "type": "text", "label": "Icon 3 (emoji)", "default": "\ud83d\udd12"},
+        {"key": "title_3", "type": "text", "label": "Feature 3 Title", "default": "Secure & Reliable"},
+        {"key": "desc_3", "type": "textarea", "label": "Feature 3 Description", "default": "Built with security best practices and reliable infrastructure."},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#f8fafc"}
+      ]
+    },
+    {
+      "key": "features-icon-list",
+      "name": "Feature List with Icons",
+      "category": "features",
+      "thumbnail": "https://placehold.co/400x250/8b5cf6/white?text=Feature+List",
+      "html": "<section class=\"py-5\" style=\"background-color: {{bg_color}};\">\n  <div class=\"container\">\n    <div class=\"row align-items-center g-5\">\n      <div class=\"col-lg-6\">\n        <h2 class=\"display-5 fw-bold mb-4\" data-bs-field=\"heading\">{{heading}}</h2>\n        <p class=\"lead text-muted mb-5\" data-bs-field=\"subheading\">{{subheading}}</p>\n        <div class=\"d-flex mb-4\">\n          <div class=\"flex-shrink-0\"><div class=\"bg-primary bg-opacity-10 rounded-3 p-3\"><span style=\"font-size: 1.5rem;\">{{icon_1}}</span></div></div>\n          <div class=\"ms-3\">\n            <h5 class=\"fw-bold\" data-bs-field=\"title_1\">{{title_1}}</h5>\n            <p class=\"text-muted\" data-bs-field=\"desc_1\">{{desc_1}}</p>\n          </div>\n        </div>\n        <div class=\"d-flex mb-4\">\n          <div class=\"flex-shrink-0\"><div class=\"bg-success bg-opacity-10 rounded-3 p-3\"><span style=\"font-size: 1.5rem;\">{{icon_2}}</span></div></div>\n          <div class=\"ms-3\">\n            <h5 class=\"fw-bold\" data-bs-field=\"title_2\">{{title_2}}</h5>\n            <p class=\"text-muted\" data-bs-field=\"desc_2\">{{desc_2}}</p>\n          </div>\n        </div>\n        <div class=\"d-flex mb-4\">\n          <div class=\"flex-shrink-0\"><div class=\"bg-warning bg-opacity-10 rounded-3 p-3\"><span style=\"font-size: 1.5rem;\">{{icon_3}}</span></div></div>\n          <div class=\"ms-3\">\n            <h5 class=\"fw-bold\" data-bs-field=\"title_3\">{{title_3}}</h5>\n            <p class=\"text-muted\" data-bs-field=\"desc_3\">{{desc_3}}</p>\n          </div>\n        </div>\n      </div>\n      <div class=\"col-lg-6\">\n        <img src=\"{{image}}\" alt=\"Features\" class=\"img-fluid rounded-4 shadow\" data-bs-field=\"image\">\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Powerful Features"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Everything you need for modern web development"},
+        {"key": "icon_1", "type": "text", "label": "Icon 1", "default": "\ud83d\ude80"},
+        {"key": "title_1", "type": "text", "label": "Feature 1 Title", "default": "Drag & Drop Builder"},
+        {"key": "desc_1", "type": "textarea", "label": "Feature 1 Desc", "default": "Intuitive drag and drop interface for effortless page building."},
+        {"key": "icon_2", "type": "text", "label": "Icon 2", "default": "\ud83c\udfa8"},
+        {"key": "title_2", "type": "text", "label": "Feature 2 Title", "default": "Custom Styling"},
+        {"key": "desc_2", "type": "textarea", "label": "Feature 2 Desc", "default": "Full control over colors, fonts, spacing and more."},
+        {"key": "icon_3", "type": "text", "label": "Icon 3", "default": "\ud83d\udcf1"},
+        {"key": "title_3", "type": "text", "label": "Feature 3 Title", "default": "Fully Responsive"},
+        {"key": "desc_3", "type": "textarea", "label": "Feature 3 Desc", "default": "Looks perfect on every device and screen size."},
+        {"key": "image", "type": "image", "label": "Feature Image", "default": "https://placehold.co/600x500/e2e8f0/475569?text=Features"},
+        {"key": "bg_color", "type": "color", "label": "Background Color", "default": "#ffffff"}
+      ]
+    },
+    {
+      "key": "features-stats",
+      "name": "Stats / Numbers Section",
+      "category": "features",
+      "thumbnail": "https://placehold.co/400x250/06b6d4/white?text=Stats",
+      "html": "<section class=\"py-5\" style=\"background: linear-gradient(135deg, {{bg_color_1}}, {{bg_color_2}}); color: white;\">\n  <div class=\"container\">\n    <div class=\"text-center mb-5\">\n      <h2 class=\"display-5 fw-bold\" data-bs-field=\"heading\">{{heading}}</h2>\n      <p class=\"lead opacity-75\" data-bs-field=\"subheading\">{{subheading}}</p>\n    </div>\n    <div class=\"row g-4 text-center\">\n      <div class=\"col-6 col-md-3\">\n        <div class=\"display-4 fw-bold\" data-bs-field=\"stat_1\">{{stat_1}}</div>\n        <p class=\"opacity-75\" data-bs-field=\"stat_label_1\">{{stat_label_1}}</p>\n      </div>\n      <div class=\"col-6 col-md-3\">\n        <div class=\"display-4 fw-bold\" data-bs-field=\"stat_2\">{{stat_2}}</div>\n        <p class=\"opacity-75\" data-bs-field=\"stat_label_2\">{{stat_label_2}}</p>\n      </div>\n      <div class=\"col-6 col-md-3\">\n        <div class=\"display-4 fw-bold\" data-bs-field=\"stat_3\">{{stat_3}}</div>\n        <p class=\"opacity-75\" data-bs-field=\"stat_label_3\">{{stat_label_3}}</p>\n      </div>\n      <div class=\"col-6 col-md-3\">\n        <div class=\"display-4 fw-bold\" data-bs-field=\"stat_4\">{{stat_4}}</div>\n        <p class=\"opacity-75\" data-bs-field=\"stat_label_4\">{{stat_label_4}}</p>\n      </div>\n    </div>\n  </div>\n</section>",
+      "fields": [
+        {"key": "heading", "type": "text", "label": "Heading", "default": "Trusted by Thousands"},
+        {"key": "subheading", "type": "textarea", "label": "Subheading", "default": "Numbers that speak for themselves"},
+        {"key": "stat_1", "type": "text", "label": "Stat 1 Number", "default": "10K+"},
+        {"key": "stat_label_1", "type": "text", "label": "Stat 1 Label", "default": "Happy Customers"},
+        {"key": "stat_2", "type": "text", "label": "Stat 2 Number", "default": "50+"},
+        {"key": "stat_label_2", "type": "text", "label": "Stat 2 Label", "default": "Templates"},
+        {"key": "stat_3", "type": "text", "label": "Stat 3 Number", "default": "99.9%"},
+        {"key": "stat_label_3", "type": "text", "label": "Stat 3 Label", "default": "Uptime"},
+        {"key": "stat_4", "type": "text", "label": "Stat 4 Number", "default": "24/7"},
+        {"key": "stat_label_4", "type": "text", "label": "Stat 4 Label", "default": "Support"},
+        {"key": "bg_color_1", "type": "color", "label": "Gradient Start", "default": "#0891b2"},
+        {"key": "bg_color_2", "type": "color", "label": "Gradient End", "default": "#06b6d4"}
+      ]
+    }
+  ]
+}
