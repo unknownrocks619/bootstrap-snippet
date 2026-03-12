@@ -27,16 +27,21 @@ class BootstrapSnippetServiceProvider extends ServiceProvider
      *  - Blade directives: @snippets($model), @snippetSlug('slug')
      *
      * Publish commands:
-     *  - `php artisan vendor:publish --tag=bootstrap-snippet`         — everything
-     *  - `php artisan vendor:publish --tag=bootstrap-snippet-config`  — config only
-     *  - `php artisan vendor:publish --tag=bootstrap-snippet-assets`  — CSS/JS only
-     *  - `php artisan vendor:publish --tag=bootstrap-snippet-sections`— sections only
+     *  - `php artisan vendor:publish --tag=bootstrap-snippet`          — everything
+     *  - `php artisan vendor:publish --tag=bootstrap-snippet-config`   — config only
+     *  - `php artisan vendor:publish --tag=bootstrap-snippet-routes`   — routes only
+     *  - `php artisan vendor:publish --tag=bootstrap-snippet-assets`   — CSS/JS only
+     *  - `php artisan vendor:publish --tag=bootstrap-snippet-sections` — sections only
      *
      * @return void
      */
     public function boot(): void
     {
-        $this->loadRoutesFrom(__DIR__.'/Routes/web.php');
+        // Load the published routes file if the user has published it,
+        // otherwise fall back to the package's built-in routes.
+        $routesFile = base_path('routes/bootstrap-snippet.php');
+        $this->loadRoutesFrom(file_exists($routesFile) ? $routesFile : __DIR__.'/../routes/web.php');
+
         $this->loadViewsFrom(__DIR__.'/../resources/views', 'bootstrap-snippet');
         $this->loadMigrationsFrom(__DIR__.'/../database/migrations');
 
@@ -45,6 +50,11 @@ class BootstrapSnippetServiceProvider extends ServiceProvider
         $this->publishes([
             __DIR__.'/Config/bootstrap-snippet.php' => config_path('bootstrap-snippet.php'),
         ], ['bootstrap-snippet', 'bootstrap-snippet-config']);
+
+        // Routes — publish to allow prefix / middleware customisation
+        $this->publishes([
+            __DIR__.'/../routes/web.php' => base_path('routes/bootstrap-snippet.php'),
+        ], ['bootstrap-snippet', 'bootstrap-snippet-routes']);
 
         // Public assets (compiled CSS / JS)
         $this->publishes([
